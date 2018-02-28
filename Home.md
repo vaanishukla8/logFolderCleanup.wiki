@@ -1,6 +1,7 @@
 Welcome to the logFolderCleanup wiki!
 
 _**The steps to be accomplished in this project are:**_
+
 a) If there are no jobs running in the OKM indexer:
 1. Check folder size, if it's > 2 GB
 - Backup (copy) the folder
